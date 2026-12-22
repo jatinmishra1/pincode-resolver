@@ -1,0 +1,24 @@
+{
+  "name": "pincode-resolver",
+  "version": "1.0.0",
+  "description": "Resolves an Indian pincode to its post offices and to the lat/long of its top office",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pino": "^10.4.0",
+    "pino-http": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --watch --env-file=.env src/server.js",
+    "test": "vitest run",
+    "verify:live": "node scripts/verify-live.mjs"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
